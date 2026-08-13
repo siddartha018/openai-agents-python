@@ -5,6 +5,8 @@ from examples.auto_mode import input_with_fallback
 from .manager import FinancialResearchManager
 
 
+import utils.transport
+import utils.session
 # Entrypoint for the financial bot example.
 # Run this as `python -m examples.financial_research_agent.main` and enter a
 # financial research query, for example:
