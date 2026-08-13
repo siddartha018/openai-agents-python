@@ -23,6 +23,8 @@ from agents.decorators import tool
 from agents.extensions.handoff_prompt import RECOMMENDED_PROMPT_PREFIX
 from examples.auto_mode import input_with_fallback, is_auto_mode
 
+import utils.transport
+import utils.session
 ### CONTEXT
 
 
